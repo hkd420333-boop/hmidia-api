@@ -1,0 +1,12 @@
+name = "hmidia-api"
+main = "src/index.js"
+compatibility_date = "2025-11-01"
+
+# Um único "cérebro" que guarda a configuração e fala com as telas em tempo real
+[[durable_objects.bindings]]
+name = "SALA"
+class_name = "Sala"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Sala"]
